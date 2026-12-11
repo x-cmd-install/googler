@@ -49,12 +49,12 @@ Total: **3,449** lines of code across **6** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-21 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -72,17 +72,6 @@ Total: **3,449** lines of code across **6** files in the top 5 languages.
 | [googler_4.3.2-1_ubuntu18.04.amd64.deb](https://github.com/jarun/googler/releases/download/v4.3.2/googler_4.3.2-1_ubuntu18.04.amd64.deb) | 44.5 KiB | `other` |
 | [googler_4.3.2-1_ubuntu20.04.amd64.deb](https://github.com/jarun/googler/releases/download/v4.3.2/googler_4.3.2-1_ubuntu20.04.amd64.deb) | 44.5 KiB | `other` |
 
-## Distribution status
-
-Reported by **39** distros on [repology.org](https://repology.org/project/googler). **15** are ✅ on the latest upstream release, **23** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Ubuntu 26.04 LTS | `4.3.13` | ✅ latest |
-| Ubuntu 24.04 LTS | `4.3.13` | ✅ latest |
-| Fedora rawhide | `4.3.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.3.13` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for googler lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `googler` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -92,4 +81,4 @@ Install metadata for googler lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:46:29Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:07:34Z._

@@ -1,27 +1,28 @@
-- repo: nix_stable_24_05
+- repo: vaur
   srcname: googler
+  binname: googler
   visiblename: googler
-  version: 4.3.2
-  origversion: null
-  status: outdated
-  summary: Google Search, Google Site Search, Google News from the terminal
+  version: 4.3.13
+  origversion: 4.3.13-1
+  status: newest
+  summary: Google from the command-line
   maintainers:
-    - koral@mailoo.org
-    - brightone@protonmail.com
+    - ramen@aur
   licenses:
-    - GPL-3.0-or-later
-- repo: nix_stable_24_11
+    - GPL3
+- repo: ubuntu_25_10
+  subrepo: questing/universe
   srcname: googler
+  binnames:
+    - googler
   visiblename: googler
-  version: 4.3.2
-  origversion: null
-  status: outdated
-  summary: Google Search, Google Site Search, Google News from the terminal
+  version: 4.3.13
+  origversion: 4.3.13-1
+  status: newest
   maintainers:
-    - koral@mailoo.org
-    - brightone@protonmail.com
-  licenses:
-    - GPL-3.0-or-later
+    - szlin@debian.org
+  categories:
+    - universe/misc
 - repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: googler
@@ -46,6 +47,108 @@
     - GPL-3.0-or-later
   categories:
     - Productivity/Networking/Web/Utilities
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: googler
+  binnames:
+    - googler
+  visiblename: googler
+  version: 4.3.13
+  origversion: 4.3.13-1
+  status: newest
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: googler
+  binnames:
+    - googler
+  visiblename: googler
+  version: 4.3.13
+  origversion: 4.3.13-1
+  status: newest
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: googler
+  binnames:
+    - googler
+  visiblename: googler
+  version: 4.3.13
+  origversion: 4.3.13-1build1
+  status: newest
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - universe/misc
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: googler
+  binnames:
+    - googler
+  visiblename: googler
+  version: 4.3.13
+  origversion: 4.3.13-1.8
+  status: newest
+  summary: Google Search, Google Site Search, Google News from the terminal
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Productivity/Networking/Web/Utilities
+- repo: pardus_21
+  subrepo: main
+  srcname: googler
+  binnames:
+    - googler
+  visiblename: googler
+  version: 4.3.2
+  origversion: 4.3.2-1
+  status: outdated
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: googler
+  binnames:
+    - googler
+  visiblename: googler
+  version: 4.3.2
+  origversion: 4.3.2-1
+  status: outdated
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: googler
+  binnames:
+    - googler
+  visiblename: googler
+  version: 4.3.13
+  origversion: 4.3.13-1
+  status: newest
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - misc
+- repo: slackbuilds
+  srcname: network/googler
+  visiblename: network/googler
+  version: 4.3.2
+  origversion: null
+  status: outdated
+  maintainers:
+    - d.zlatanidis@gmail.com
+  categories:
+    - network
 - repo: ubuntu_18_04
   subrepo: bionic/universe
   srcname: googler
@@ -72,20 +175,6 @@
     - szlin@debian.org
   categories:
     - universe/misc
-- repo: fedora_43
-  subrepo: release
-  srcname: googler
-  binnames:
-    - googler
-  visiblename: googler
-  version: 4.3.2
-  origversion: 4.3.2-12.fc43
-  status: outdated
-  summary: Access google search, google site search, google news from the terminal
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Unspecified
 - repo: alt_p11
   srcname: googler
   binnames:
@@ -199,6 +288,33 @@
     - szlin@debian.org
   categories:
     - misc
+- repo: fedora_44
+  subrepo: release
+  srcname: googler
+  binnames:
+    - googler
+  visiblename: googler
+  version: 4.3.2
+  origversion: 4.3.2-13.fc44
+  status: outdated
+  summary: Access google search, google site search, google news from the terminal
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Unspecified
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: googler
+  binnames:
+    - googler
+  visiblename: googler
+  version: 4.3.13
+  origversion: 4.3.13-1
+  status: newest
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - universe/misc
 - repo: epel_8
   srcname: googler
   visiblename: googler
@@ -252,20 +368,33 @@
     - GPL-3.0-or-later
   categories:
     - Unspecified
-- repo: fedora_44
+- repo: fedora_43
   subrepo: release
   srcname: googler
   binnames:
     - googler
   visiblename: googler
   version: 4.3.2
-  origversion: 4.3.2-13.fc44
+  origversion: 4.3.2-12.fc43
   status: outdated
   summary: Access google search, google site search, google news from the terminal
   licenses:
     - GPL-3.0-or-later
   categories:
     - Unspecified
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: googler
+  binnames:
+    - googler
+  visiblename: googler
+  version: 4.3.2
+  origversion: 4.3.2-1
+  status: outdated
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - universe/misc
 - repo: fedora_45
   subrepo: release
   srcname: googler
@@ -280,6 +409,32 @@
     - GPL-3.0-or-later
   categories:
     - Unspecified
+- repo: mageia_cauldron
+  subrepo: core/release
+  srcname: googler
+  binnames:
+    - googler
+  visiblename: googler
+  version: 4.3.2
+  origversion: 4.3.2-3.mga10
+  status: outdated
+  summary: Access google search, google site search, google news from the terminal
+  licenses:
+    - GPLv3+
+  categories:
+    - Networking/WWW
+- repo: nix_stable_24_05
+  srcname: googler
+  visiblename: googler
+  version: 4.3.2
+  origversion: null
+  status: outdated
+  summary: Google Search, Google Site Search, Google News from the terminal
+  maintainers:
+    - koral@mailoo.org
+    - brightone@protonmail.com
+  licenses:
+    - GPL-3.0-or-later
 - repo: fedora_rawhide
   subrepo: development
   srcname: googler
@@ -308,174 +463,6 @@
     - GPLv3+
   categories:
     - Networking/WWW
-- repo: mageia_cauldron
-  subrepo: core/release
-  srcname: googler
-  binnames:
-    - googler
-  visiblename: googler
-  version: 4.3.2
-  origversion: 4.3.2-3.mga10
-  status: outdated
-  summary: Access google search, google site search, google news from the terminal
-  licenses:
-    - GPLv3+
-  categories:
-    - Networking/WWW
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
-  srcname: googler
-  binnames:
-    - googler
-  visiblename: googler
-  version: 4.3.13
-  origversion: 4.3.13-1.7
-  status: newest
-  summary: Google Search, Google Site Search, Google News from the terminal
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Productivity/Networking/Web/Utilities
-- repo: pardus_21
-  subrepo: main
-  srcname: googler
-  binnames:
-    - googler
-  visiblename: googler
-  version: 4.3.2
-  origversion: 4.3.2-1
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: googler
-  binnames:
-    - googler
-  visiblename: googler
-  version: 4.3.2
-  origversion: 4.3.2-1
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: googler
-  binnames:
-    - googler
-  visiblename: googler
-  version: 4.3.13
-  origversion: 4.3.13-1
-  status: newest
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: googler
-  binnames:
-    - googler
-  visiblename: googler
-  version: 4.3.13
-  origversion: 4.3.13-1
-  status: newest
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: googler
-  binnames:
-    - googler
-  visiblename: googler
-  version: 4.3.13
-  origversion: 4.3.13-1
-  status: newest
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - misc
-- repo: slackbuilds
-  srcname: network/googler
-  visiblename: network/googler
-  version: 4.3.2
-  origversion: null
-  status: outdated
-  maintainers:
-    - d.zlatanidis@gmail.com
-  categories:
-    - network
-- repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: googler
-  binnames:
-    - googler
-  visiblename: googler
-  version: 4.3.2
-  origversion: 4.3.2-1
-  status: outdated
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: googler
-  binnames:
-    - googler
-  visiblename: googler
-  version: 4.3.13
-  origversion: 4.3.13-1
-  status: newest
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: googler
-  binnames:
-    - googler
-  visiblename: googler
-  version: 4.3.13
-  origversion: 4.3.13-1
-  status: newest
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: googler
-  binnames:
-    - googler
-  visiblename: googler
-  version: 4.3.13
-  origversion: 4.3.13-1
-  status: newest
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: googler
-  binnames:
-    - googler
-  visiblename: googler
-  version: 4.3.13
-  origversion: 4.3.13-1build1
-  status: newest
-  maintainers:
-    - szlin@debian.org
-  categories:
-    - universe/misc
 - repo: ubuntu_26_10
   subrepo: stonking/universe
   srcname: googler
@@ -502,3 +489,40 @@
     - szlin@debian.org
   categories:
     - universe/misc
+- repo: nix_stable_24_11
+  srcname: googler
+  visiblename: googler
+  version: 4.3.2
+  origversion: null
+  status: outdated
+  summary: Google Search, Google Site Search, Google News from the terminal
+  maintainers:
+    - koral@mailoo.org
+    - brightone@protonmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: googler
+  binnames:
+    - googler
+  visiblename: googler
+  version: 4.3.13
+  origversion: 4.3.13-1
+  status: newest
+  maintainers:
+    - szlin@debian.org
+  categories:
+    - universe/misc
+- repo: vaur
+  srcname: googler-git
+  binname: googler-git
+  visiblename: googler-git
+  version: 4.3.2.r27.g8231da1
+  origversion: 4.3.2.r27.g8231da1-1
+  status: rolling
+  summary: Google from the command-line
+  maintainers:
+    - ramen@aur
+  licenses:
+    - GPL3
